@@ -1,0 +1,89 @@
+.legacy-page {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 64px 24px 80px;
+}
+
+.legacy-header {
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 2px solid #C6A978;
+}
+
+.legacy-header h1 {
+    margin: 0 0 8px;
+    color: #173D32;
+    font-size: clamp(42px, 6vw, 64px);
+}
+
+.legacy-header p {
+    margin: 0;
+    color: #777A75;
+}
+
+.legacy-content {
+    display: grid;
+    gap: 32px;
+}
+
+.legacy-content section {
+    padding-bottom: 28px;
+    border-bottom: 1px solid #D9D6CC;
+}
+
+.legacy-content section:last-child {
+    border-bottom: 0;
+}
+
+.legacy-content h2 {
+    margin: 0 0 16px;
+    color: #173D32;
+    font-size: 26px;
+}
+
+.legacy-content p {
+    color: #343832;
+    line-height: 1.7;
+}
+
+.legacy-content a {
+    color: #173D32;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.legacy-content dl {
+    display: grid;
+    grid-template-columns: minmax(150px, 0.35fr) 1fr;
+    gap: 10px 20px;
+    margin: 20px 0;
+}
+
+.legacy-content dt {
+    color: #173D32;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.legacy-content dd {
+    margin: 0;
+    color: #343832;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .legacy-page {
+        padding: 40px 20px 56px;
+    }
+
+    .legacy-content dl {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .legacy-content dd {
+        margin-bottom: 8px;
+    }
+}
