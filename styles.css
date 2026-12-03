@@ -57,68 +57,117 @@ p{
 
 /* Partie Nav Bar */
 nav {
-    background-color: #0B0D0C; ;
+    box-sizing: border-box;
+    width: 100%;
+    background-color: #0B0D0C;
     margin: auto;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
     padding: 0;
     margin: 0;
 }
 
 nav > ul {
-  display: flex;
-  list-style: none;
-  background-color: #0B0D0C;
-  margin: 0;
-  padding: 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    list-style: none;
+    background-color: #0B0D0C;
+    margin: 0;
+    padding: 0;
 }
 
 nav > ul > li {
-  position: relative; 
+    position: relative;
 }
 
-
-nav img {
+nav img,
+nav svg {
     height: 40px;
     width: auto;
     display: block;
 }
 
 nav a {
-  display: block;
-  color: white;
-  padding: 15px 20px;
-  text-decoration: none;
-  transition: all 0.3s ease;
+    box-sizing: border-box;
+    display: block;
+    color: white;
+    padding: 15px clamp(10px, 1.5vw, 20px);
+    text-decoration: none;
+    transition: background-color 0.3s ease;
 }
 
-nav a:hover {
-  background-color: #777A75;
-  transition: all 0.3s ease;
-
+nav a:hover,
+nav a:focus-visible {
+    background-color: #777A75;
 }
-
 
 nav span {
-    padding: 10px 20px;
+    padding: 0;
 }
 
 .cart-btn {
     position: relative;
-    width: 25px;
-    fill: #F3F0E8;     
+    width: 45px;
+    fill: #F3F0E8;
     text-decoration: none;
     padding: 10px;
 }
 
-.logo-btn{
+.logo-btn {
     position: relative;
-    width: 40px;
-    fill: #F3F0E8;     
+    width: 60px;
+    fill: #F3F0E8;
     text-decoration: none;
     padding: 10px;
 }
 
+nav .logo-btn svg,
+nav .cart-btn svg {
+    width: 100%;
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    nav > ul {
+        justify-content: center;
+    }
+
+    nav > ul#left {
+        width: 100%;
+    }
+
+    nav > ul#left > li:first-child {
+        flex-basis: 100%;
+    }
+
+    nav > ul#left > li:first-child a {
+        width: fit-content;
+        margin: 0 auto;
+    }
+
+    nav > ul#left > li:not(:first-child) {
+        flex: 1 1 auto;
+        text-align: center;
+    }
+
+    nav > ul#right {
+        width: 100%;
+    }
+}
+
+@media (max-width: 380px) {
+    nav > ul#left > li:not(:first-child) a {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+}
 
 
 button {
@@ -264,5 +313,4 @@ button:hover {
         text-align: left;
     }
 }
-
 

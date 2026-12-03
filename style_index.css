@@ -57,34 +57,63 @@
 
 
 .mod_description {
+  box-sizing: border-box;
   display: flex;
-  flex-direction: row; 
-  align-items: center; 
+  flex-direction: row;
+  align-items: center;
   justify-content: center;
-  gap: 32px; 
-  max-width: 1100px; 
-  margin: 0 auto; 
+  gap: clamp(20px, 4vw, 40px);
+  max-width: 1100px;
+  margin: 0 auto;
   padding: 20px;
 }
 
 .mod_description_left {
-  flex: 1; 
+  flex: 1 1 0;
+  min-width: 0;
   text-align: center;
 }
 
 .mod_description_left img {
-  max-width: 100%; 
+  display: block;
+  width: 100%;
+  max-width: 520px;
   height: auto;
+  margin: 0 auto;
   border-radius: 10px;
 }
 
 .mod_description_right {
-  flex: 1.5; 
+  flex: 1.5 1 0;
+  min-width: 0;
 }
 
 .mod_description_right p {
   text-align: justify;
-  line-height: 1.6; 
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .mod_description {
+    flex-direction: column;
+    gap: 24px;
+    padding: 32px 20px;
+    border-radius: 5px;
+  }
+
+  .mod_description_left,
+  .mod_description_right {
+    width: 100%;
+  }
+
+  .mod_description_left img {
+    max-height: 45vh;
+    object-fit: contain;
+  }
+
+  .mod_description_right p {
+    text-align: left;
+  }
 }
 
 
@@ -328,7 +357,6 @@
     min-height: 300px;
   }
 }
-
 
 
 
