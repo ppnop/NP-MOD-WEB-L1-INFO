@@ -97,7 +97,7 @@
         <img src="assets/images/hook_background.jpeg" alt="Montre Seiko Mod">
         <h1 id="Catch_phrase">Le caractère d'une grande montre, <br>
             à votre poignet.</h1>
-        <button id="button_products">Découvrir nos collections</button>
+        <a id="button_products" href="catalog.html">Découvrir nos collections</a>
     </div>
 
 
@@ -193,7 +193,7 @@
         <div class="container">
             <h2>Vous souhaitez une montre qui vous ressemble vraiment ?</h2>
             <p>Contactez nous pour obtenir un devis. Votre montre personnalisée vous attend déjà.</p>
-            <button type="button">Nous contacter</button>
+            <a class="section_action" href="contact.html">Nous contacter</a>
         </div>
     </section>
     <div class="line_bg_black">
@@ -202,12 +202,122 @@
     <section class="history">
         <div class="container">
             <h2>En savoir plus sur nous...</h2>
-            <button type="button">Notre Histoire</button>
+            <a class="section_action" href="history.html">Notre Histoire</a>
         </div>
         <div>
             <img src="assets/images/history.jpeg" alt="Montage d'une SeikoMod">
         </div>
     </section>
+
+
+
+
+
+
+    <footer class="footer">
+        <div class="footerPayments">
+            <p class="footerContact__title">Des modes de paiement sécurisé</p>
+            <div class="footer__payment-icons">
+                <img alt="Carte bancaire" class="svg_picto" src="assets/svg_footer/ho-picto-cb.svg">
+                <img alt="Visa" class="svg_picto" src="assets/svg_footer/ho-picto-visa.svg">
+                <img alt="PayPal" class="svg_picto" src="assets/svg_footer/ho-picto-paypal.svg">
+                <img alt="Mastercard" class="svg_picto" src="assets/svg_footer/ho-picto-mastercard.svg">
+                <img alt="American Express" class="svg_picto" src="assets/svg_footer/ho-picto-american-express.svg">
+                <img alt="Alma" class="svg_picto" src="assets/svg_footer/ho-picto-american-alma.svg">
+                <img alt="Apple Pay" class="svg_picto" src="assets/svg_footer/ho-picto-american-applepay.svg">
+                <img alt="Google Pay" class="svg_picto" src="assets/svg_footer/ho-picto-american-googlepay.svg">
+                <img alt="Bancontact" class="svg_picto" src="assets/svg_footer/ho-picto-american-bancontact.svg">
+            </div>
+        </div>
+
+
+        <div class="footerShippings">
+            <p class="footerContact__title">Des modes de livraison adaptés</p>
+            <img alt="Colissimo" class="svg_picto" src="assets/svg_footer/ho-picto-american-colissimo.svg">
+            <img alt="Chronopost" class="svg_picto" src="assets/svg_footer/ho-picto-american-chronopost.svg">
+            <img alt="Mondial Relay" class="svg_picto" src="assets/svg_footer/ho-picto-american-mondialrelay.svg">
+        </div>
+
+
+
+
+
+
+        <div class="footer__links">
+            <ul>
+                <li class="footer__link"><a href="legacy.html"><span href="">Mentions Légales </span></a></li>
+            </ul>
+        </div>
+
+
+        <div class="footer__brand">
+            <a class="logo-btn" href="index.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="500 640 920 640"
+                    role="img" aria-label="Logo NP MODS">
+                    <defs>
+                        <mask id="trou-cadran" maskUnits="userSpaceOnUse" x="500" y="640" width="920" height="640">
+                            <rect x="500" y="640" width="920" height="640" fill="#fff" />
+                            <circle cx="1050" cy="833" r="130" fill="#000" />
+                        </mask>
+                        <g id="repere">
+                            <line x1="1050" y1="722" x2="1050" y2="742" />
+                        </g>
+                    </defs>
+
+                    <g fill="#fff">
+                        <!-- N -->
+                        <polygon points="520,735 557,660 645,735 878,1255 878,1260 584,802 557,1260 555,1260" />
+
+                        <!-- P (hampe + anneau) avec cadran évidé -->
+                        <g mask="url(#trou-cadran)">
+                            <rect x="878" y="660" width="69" height="600" />
+                            <circle cx="1050" cy="833" r="171" />
+                        </g>
+
+                        <!-- Repères et centre du cadran -->
+                        <g stroke="#fff" stroke-width="3.5" fill="none">
+                            <use href="#repere" />
+                            <use href="#repere" transform="rotate(30 1050 833)" />
+                            <use href="#repere" transform="rotate(60 1050 833)" />
+                            <use href="#repere" transform="rotate(90 1050 833)" />
+                            <use href="#repere" transform="rotate(120 1050 833)" />
+                            <use href="#repere" transform="rotate(150 1050 833)" />
+                            <use href="#repere" transform="rotate(180 1050 833)" />
+                            <use href="#repere" transform="rotate(210 1050 833)" />
+                            <use href="#repere" transform="rotate(240 1050 833)" />
+                            <use href="#repere" transform="rotate(270 1050 833)" />
+                            <use href="#repere" transform="rotate(300 1050 833)" />
+                            <use href="#repere" transform="rotate(330 1050 833)" />
+                        </g>
+                        <circle cx="1050" cy="833" r="4" />
+
+                        <!-- M -->
+                        <polygon
+                            points="955,1262 955,1073 990,1073 1018,1215 1047,1073 1082,1073 1082,1262 1060,1262 1060,1110 1032,1262 1003,1262 977,1110 977,1262" />
+
+                        <!-- O -->
+                        <path fill-rule="evenodd"
+                            d="M1148,1073 C1182,1073 1206,1112 1206,1168 C1206,1224 1182,1263 1148,1263 C1114,1263 1090,1224 1090,1168 C1090,1112 1114,1073 1148,1073 Z
+      M1147,1102 C1131,1102 1118,1128 1118,1168 C1118,1208 1131,1234 1147,1234 C1163,1234 1177,1208 1177,1168 C1177,1128 1163,1102 1147,1102 Z" />
+
+                        <!-- D -->
+                        <path fill-rule="evenodd" d="M1214,1073 H1245 C1288,1073 1314,1110 1314,1168 C1314,1226 1288,1262 1245,1262 H1214 Z
+      M1240,1100 V1235 H1252 C1272,1235 1286,1210 1286,1168 C1286,1126 1272,1100 1252,1100 Z" />
+                    </g>
+
+                    <!-- S -->
+                    <path
+                        d="M1383,1100 C1372,1088 1334,1082 1335,1118 C1336,1150 1382,1165 1382,1210 C1382,1252 1340,1256 1322,1232"
+                        fill="none" stroke="#fff" stroke-width="25" />
+                </svg></a>
+            <p class="footer__copyright">©2026 NP MODS</p>
+        </div>
+    </footer>
+
+
+
+
+
+
 
 </body>
 

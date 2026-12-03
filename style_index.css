@@ -35,10 +35,12 @@
   bottom: 12%;    
   left: 8%;       
   z-index: 2;     
+  display: inline-block;
   background-color: #C6A978;
   font-size: clamp(18px, 2.5vw, 32px);
   font-weight: bold;
   color: #F3F0E8;
+  text-decoration: none;
   padding: 12px 24px;
   border-radius: 5px;
   border: none;
@@ -326,7 +328,6 @@
     min-height: 300px;
   }
 }
-
 
 
 
