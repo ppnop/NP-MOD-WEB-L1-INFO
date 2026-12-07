@@ -1,0 +1,150 @@
+body {
+  background-color: #F3F0E8;
+  color: #343832;
+}
+
+.intro {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(48px, 8vw, 88px) clamp(20px, 5vw, 60px) 36px;
+}
+
+.intro h1 {
+  margin: 0;
+  color: #173D32;
+  font-size: clamp(42px, 6vw, 64px);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.intro p {
+  max-width: 600px;
+  margin: 0;
+  color: #777A75;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.trait {
+  width: 64px;
+  height: 3px;
+  margin: 22px 0;
+  background-color: #C6A978;
+}
+
+.catalogue {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 5vw, 60px) clamp(56px, 8vw, 96px);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2.5vw, 28px);
+}
+
+.produit {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+  background-color: #fffefa;
+  border: 1px solid #DDD8CC;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(11, 13, 12, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.produit:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 38px rgba(11, 13, 12, 0.12);
+}
+
+.produit img {
+  width: 100%;
+  height: clamp(220px, 24vw, 280px);
+  display: block;
+  object-fit: contain;
+  padding: 20px;
+  box-sizing: border-box;
+  background: linear-gradient(145deg, #ECE7DA, #F8F5ED);
+  border-bottom: 1px solid #E8E3D7;
+}
+
+.produit h2 {
+  min-height: 2.2em;
+  margin: 20px 20px 8px;
+  color: #173D32;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(22px, 2.2vw, 28px);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.produit p {
+  min-height: 48px;
+  margin: 0 20px;
+  color: #777A75;
+  flex-grow: 1;
+  line-height: 1.6;
+}
+
+.prix {
+  margin: 18px 20px 16px;
+  color: #173D32;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.bouton {
+  display: block;
+  margin: 0 20px 20px;
+  padding: 12px 16px;
+  border: 1px solid #173D32;
+  border-radius: 5px;
+  background-color: #173D32;
+  color: #F3F0E8;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.bouton:hover,
+.bouton:focus-visible {
+  background-color: #C6A978;
+  color: #0B0D0C;
+}
+
+@media (max-width: 900px) {
+  .catalogue {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .intro {
+    padding-top: 40px;
+  }
+
+  .catalogue {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .produit img {
+    height: 260px;
+  }
+
+  .produit h2,
+  .produit p,
+  .prix {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+
+  .bouton {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+}
