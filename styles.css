@@ -56,7 +56,7 @@ p{
 
 
 /* Partie Nav Bar */
-nav {
+body > nav {
     box-sizing: border-box;
     width: 100%;
     background-color: #0B0D0C;
@@ -69,7 +69,7 @@ nav {
     margin: 0;
 }
 
-nav > ul {
+body > nav > ul {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -79,18 +79,18 @@ nav > ul {
     padding: 0;
 }
 
-nav > ul > li {
+body > nav > ul > li {
     position: relative;
 }
 
-nav img,
-nav svg {
+body > nav img,
+body > nav svg {
     height: 40px;
     width: auto;
     display: block;
 }
 
-nav a {
+body > nav a {
     box-sizing: border-box;
     display: block;
     color: white;
@@ -99,12 +99,12 @@ nav a {
     transition: background-color 0.3s ease;
 }
 
-nav a:hover,
-nav a:focus-visible {
+body > nav a:hover,
+body > nav a:focus-visible {
     background-color: #777A75;
 }
 
-nav span {
+body > nav span {
     padding: 0;
 }
 
@@ -124,46 +124,46 @@ nav span {
     padding: 10px;
 }
 
-nav .logo-btn svg,
-nav .cart-btn svg {
+body > nav .logo-btn svg,
+body > nav .cart-btn svg {
     width: 100%;
 }
 
 @media (max-width: 700px) {
-    nav {
+    body > nav {
         flex-direction: column;
         align-items: stretch;
     }
 
-    nav > ul {
+    body > nav > ul {
         justify-content: center;
     }
 
-    nav > ul#left {
+    body > nav > ul#left {
         width: 100%;
     }
 
-    nav > ul#left > li:first-child {
+    body > nav > ul#left > li:first-child {
         flex-basis: 100%;
     }
 
-    nav > ul#left > li:first-child a {
+    body > nav > ul#left > li:first-child a {
         width: fit-content;
         margin: 0 auto;
     }
 
-    nav > ul#left > li:not(:first-child) {
+    body > nav > ul#left > li:not(:first-child) {
         flex: 1 1 auto;
         text-align: center;
     }
 
-    nav > ul#right {
+    body > nav > ul#right {
         width: 100%;
     }
 }
 
 @media (max-width: 380px) {
-    nav > ul#left > li:not(:first-child) a {
+    body > nav > ul#left > li:not(:first-child) a {
         padding: 12px 8px;
         font-size: 13px;
     }
@@ -313,4 +313,3 @@ button:hover {
         text-align: left;
     }
 }
-
