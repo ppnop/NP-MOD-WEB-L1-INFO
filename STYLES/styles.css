@@ -17,7 +17,7 @@ hr{
 h1 {
     font-family: "Cormorant Garamond", serif;
     font-optical-sizing: auto;
-    font-weight: weight;
+    font-weight: bold;
     font-style: normal;
 }
 
@@ -41,7 +41,7 @@ p{
     font-family: "Inter", serif;
     font-size: 14px;
     font-optical-sizing: auto;
-    font-weight: weight;
+    font-weight: normal;
     font-style: normal;
 }
 
